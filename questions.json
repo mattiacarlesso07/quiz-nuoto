@@ -1,0 +1,2015 @@
+[
+  {
+    "id": 4,
+    "question": "Attività speciali \n\nCos’è un corso in acqua per bambini al di \nsotto dei 3 anni?",
+    "options": {
+      "A": "Ambientamento e scivolamento con   attività ludiche finalizzate",
+      "B": "Imparare la disciplina e l’ordine con   rigido controllo tecnico sulle  esercitazioni",
+      "C": "Stile libero con respirazione, dorso ed   alcune bracciate a farfalla",
+      "D": "Nessun obiettivo particolare"
+    },
+    "correct": ""
+  },
+  {
+    "id": 9,
+    "question": "Attività speciali \n\nIl bimbo di 4-10 mesi in acqua può:",
+    "options": {
+      "A": "L’esercizio fisico lavora sulle   caratteristiche residue del disabile,  non sul danno fisico",
+      "B": "Entrambe le attività devono essere   svolte da personale specializzato",
+      "C": "Entrambe sono attività di   condizionamento acquatico generale  per persone con mobilità limitata",
+      "D": "Sul bordo vasca, in piedi"
+    },
+    "correct": ""
+  },
+  {
+    "id": 15,
+    "question": "Attività speciali \n\nIn un corso di prima infanzia la presenza del \ngenitore e assolutamente necessaria ed \nindispensabile: \n\nspecifiche",
+    "options": {
+      "A": "L’adattamento all’acqua",
+      "B": "Lo sviluppo delle capacità   condizionali",
+      "C": "Percezione dello spazio",
+      "D": "Lateralità"
+    },
+    "correct": ""
+  },
+  {
+    "id": 17,
+    "question": "Attività speciali \n\nIndica i principali obiettivi dell’attività in \nacqua per bambini di tre anni:  \n\nlivello di motricità",
+    "options": {
+      "A": "Unire tutti i bambini da 0 a 3 anni",
+      "B": "Non creare alcun tipo di divisione o   gerarchia",
+      "C": "Favorire lo sviluppo psicomotorio,   cognitivo e socio – affettivo del  bambino",
+      "D": "Apprendere le tecniche delle nuotate"
+    },
+    "correct": ""
+  },
+  {
+    "id": 25,
+    "question": "Attività speciali \n\nLa paresi cerebrale si manifesta:",
+    "options": {
+      "A": "È utile perché consente di   specializzare prima gli allievi e di  raggiungere prima risultati agonistici",
+      "B": "Non è di nessuna utilità",
+      "C": "Favorisce un più intenso sviluppo   della forza",
+      "D": "Favorisce il formarsi di una migliore  coordinazione acquatica dovuta alla  plasticità del sistema nervoso"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 28,
+    "question": "Attività speciali \n\nNel nuoto in gravidanza la temperatura \ndell’acqua consigliata è:",
+    "options": {
+      "A": "Lesione toracica",
+      "B": "Lesione cervicale",
+      "C": "Lesione sacro-coccigea",
+      "D": "Lesione lombare"
+    },
+    "correct": ""
+  },
+  {
+    "id": 35,
+    "question": "Attività speciali \n\nPunti essenziali della pedagogia inclusiva:",
+    "options": {
+      "A": "Programmare un allenamento a fini   agonistici",
+      "B": "Potenziare le capacità condizionali e   coordinative",
+      "C": "Fare attività acquatica basata sulla   patologia dell’anziano",
+      "D": "Ci sono dei cambiamenti evidenti  nell’individuo che comunque non  rappresentano un limite all’attività  sportiva"
+    },
+    "correct": ""
+  },
+  {
+    "id": 43,
+    "question": "Attività speciali \n\nQuale tra questi è uno dei cambiamenti più \nrilevanti legati all’invecchiamento?",
+    "options": {
+      "A": "Pensiero intuitivo",
+      "B": "Altruismo",
+      "C": "Piena consapevolezza del corpo",
+      "D": "Egocentrismo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 44,
+    "question": "Attività speciali \n\nQuali aspetti possono creare un disincentivo \nall’attività in un soggetto anziano?",
+    "options": {
+      "A": "La ricerca di un punto di incontro fra  esigenze didattiche ed esigenze  dell’utente",
+      "B": "L’inadeguatezza della proposta, della   struttura e la rigidità",
+      "C": "L’attenzione massima posta   all’inadeguatezza fisica dell’utente",
+      "D": "La composizione di gruppi per   motivazione e condizioni di  funzionalità"
+    },
+    "correct": ""
+  },
+  {
+    "id": 45,
+    "question": "Attività speciali \n\nQuali sono considerate popolazioni speciali?",
+    "options": {
+      "A": "Gestanti, neonatale, prescolare,   terza età, disabili",
+      "B": "Atleti e disabili",
+      "C": "Terza età e bambini",
+      "D": "Pallanuotisti e sincronette"
+    },
+    "correct": ""
+  },
+  {
+    "id": 52,
+    "question": "Biofiosiologia \n\nNella contrazione isotonica:",
+    "options": {
+      "A": "Ambientamento e scivolamento con   attività ludiche finalizzate",
+      "B": "Stile libero con respirazione, dorso ed   alcune bracciate a farfalla",
+      "C": "Imparare la disciplina e l’ordine",
+      "D": "Aumento della capacità aerobica"
+    },
+    "correct": ""
+  },
+  {
+    "id": 61,
+    "question": "Biofisiologia \n\nCos’è la frequenza cardiaca?",
+    "options": {
+      "A": "Dal ventricolo destro",
+      "B": "Dalle vene cave",
+      "C": "Dalle vene polmonari",
+      "D": "Nessuna delle risposte è corretta"
+    },
+    "correct": ""
+  },
+  {
+    "id": 70,
+    "question": "Biofisiologia \n\nDefinizione di ossa: \n\neseguono in una giornata",
+    "options": {
+      "A": "Il numero degli atti respiratori che si   eseguono in un minuto",
+      "B": "La capacità dell’individuo di respirare",
+      "C": "La durata temporale di un singolo   atto respiratorio",
+      "D": "Impulsi nervosi"
+    },
+    "correct": ""
+  },
+  {
+    "id": 81,
+    "question": "Biofisiologia \n\nGli scambi respiratori avvengono: \n\nscheletrico",
+    "options": {
+      "A": "Sistema di organi che ha la funzione   di sostegno del corpo e protezione  degli organi interni",
+      "B": "Parte del muscolo costituita da   tessuto connettivo che lo collega  all’osso",
+      "C": "Struttura polimorfica complessa",
+      "D": "L’unione funzionale di cellule simili"
+    },
+    "correct": ""
+  },
+  {
+    "id": 93,
+    "question": "Biofisiologia \n\nIl glicogeno è:",
+    "options": {
+      "A": "Endogeni ed esogeni",
+      "B": "Muscolari ed energetici",
+      "C": "Genetici e psicologici",
+      "D": "Antropologici e sociali"
+    },
+    "correct": ""
+  },
+  {
+    "id": 105,
+    "question": "Biofisiologia \n\nIn un’inspirazione la gabbia toracica si \nespande, ed il diaframma:",
+    "options": {
+      "A": "L’assorbimento dei principi alimentari",
+      "B": "Il trasporto dei principi alimentari",
+      "C": "Il complesso di reazioni chimiche  vitali dell’organismo umano",
+      "D": "L’utilizzo dei grassi da parte  dell’organismo umano"
+    },
+    "correct": ""
+  },
+  {
+    "id": 108,
+    "question": "Biofisiologia \n\nIn una respirazione a riposo si immettono in \nogni inspirazione circa: \n\nlunghezza",
+    "options": {
+      "A": "Si contrae accorciandosi",
+      "B": "Si contrae allungandosi",
+      "C": "Si allunga contraendosi",
+      "D": "La tensione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 118,
+    "question": "Biofisiologia \n\nLa caratteristica di base dell’apparato \nmuscolare è:",
+    "options": {
+      "A": "Affettive",
+      "B": "Energetiche",
+      "C": "Cognitive",
+      "D": "Sociali"
+    },
+    "correct": ""
+  },
+  {
+    "id": 121,
+    "question": "Biofisiologia \n\nLa frequenza respiratoria è:",
+    "options": {
+      "A": "All’allontanamento reciproco dei  filamenti di actina e miosina",
+      "B": "All’avvicinamento e sovrapposizione   reciproca dei filamenti di actina e  miosina",
+      "C": "All’avvicinamento delle miofibrille   l’una all’altra",
+      "D": "All’avvicinamento delle fibre bianche   alle fibre rosse"
+    },
+    "correct": ""
+  },
+  {
+    "id": 128,
+    "question": "Biofisiologia \n\nLa quantità di sangue nel corpo umano, \nrispetto al peso totale, ammonta a: \n\ncarbonica",
+    "options": {
+      "A": "Trasportare sostanze nutritive",
+      "B": "Fluidificare la muscolatura",
+      "C": "Prima specie",
+      "D": "Seconda specie"
+    },
+    "correct": ""
+  },
+  {
+    "id": 130,
+    "question": "Biofisiologia \n\nLe arterie sono: \n\ndiaframma",
+    "options": {
+      "A": "La contrazione del diaframma e dei   muscoli intercostali",
+      "B": "La contrazione della muscolatura   addominale",
+      "C": "Nessuna delle risposte precedenti",
+      "D": "Vasi sanguigni che vanno dai capillari   al cuore"
+    },
+    "correct": ""
+  },
+  {
+    "id": 143,
+    "question": "Biofisiologia \n\nPer gittata cardiaca si intende",
+    "options": {
+      "A": "Le braccia e le gambe",
+      "B": "Gli arti, il torace e l’addome",
+      "C": "Gli organi interni",
+      "D": "Il midollo osseo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 156,
+    "question": "Biofisiologia \n\nQuali tipi di ossa sono contenute nello \nscheletro?",
+    "options": {
+      "A": "Cellula, tessuto, organo, sistema",
+      "B": "Sistema, cellula, organo, tessuto",
+      "C": "Cellula, organo, sistema, tessuto",
+      "D": "Tessuto, cellula,, sistema, organo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 168,
+    "question": "Fitness in acqua \n\nA quale tipo di utente è più adatto \nl’aquaswimtraining?",
+    "options": {
+      "A": "Omero, ulna, radio, sterno",
+      "B": "Fegato cuore, intestino, stomaco",
+      "C": "Tricipite, gastrocnemio, gran dorsale",
+      "D": "Dura madre, perineo, scroto"
+    },
+    "correct": ""
+  },
+  {
+    "id": 173,
+    "question": "Fitness in acqua \n\nL’aquatic gym è caratterizzata da:",
+    "options": {
+      "A": "La profondità dell’acqua",
+      "B": "I tempi minimi e massimi di   esecuzione del gesto",
+      "C": "I nomi degli allievi",
+      "D": "I codici di comunicazione del nuoto   agonistico"
+    },
+    "correct": ""
+  },
+  {
+    "id": 177,
+    "question": "Fitness in acqua \n\nNel fitness in acqua il lavoro degli arti \nsuperiori \n\nricerca l’allenamento e la \nperformance",
+    "options": {
+      "A": "Elementare, introduttiva al mondo del   fitness acquatico",
+      "B": "Che mira principalmente al   mantenimento dell’efficienza fisica",
+      "C": "Rivolta ad un pubblico amatoriale",
+      "D": "Acqua bassa"
+    },
+    "correct": ""
+  },
+  {
+    "id": 179,
+    "question": "Fitness in acqua \n\nNell’aquaswimtraining la difficoltà \ndell’esercizio aumenta o diminuisce in \nfunzione di:",
+    "options": {
+      "A": "È indifferente",
+      "B": "A terra si spinge verso il basso in  sintonia con la forza di gravità, in  acqua verso l’alto in sintonia con la  spinta idrostatica",
+      "C": "A terra si sfrutta la spinta idrostatica,   in acqua si sfrutta la gravità",
+      "D": "Posizione del corpo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 181,
+    "question": "Fitness in acqua \n\nNella ginnastica in acqua, per fare resistenza \noccorre lavorare:",
+    "options": {
+      "A": "Proporre esercizi opportunamente   programmati in relazione all’obiettivo",
+      "B": "Evitare esercizi con intensità troppo   blanda o sottosoglia",
+      "C": "Preoccuparsi che gli esercizi vengano  eseguiti biomeccanicamente in modo  corretto",
+      "D": "Tutte le risposte precedenti sono   corrette"
+    },
+    "correct": ""
+  },
+  {
+    "id": 185,
+    "question": "Fitness in acqua \n\nQuale tipo di lezione viene strutturata in \nripetizioni di blocchi uniti ed è definita \nprecoreografata? \n\ndell’istruttore",
+    "options": {
+      "A": "La musica, il bordo, la  strumentazione",
+      "B": "La profondità, la tipologia di allievi, la   temperatura dell’acqua",
+      "C": "La massa corporea non condiziona  l’esecuzione di un esercizio a terra",
+      "D": "La massa corporea non condiziona   l’esecuzione di un esercizio in acqua"
+    },
+    "correct": ""
+  },
+  {
+    "id": 190,
+    "question": "La cultura \ndell’acqua \n\nAttività terrestre ed acquatica: \n\nconosciuti, defaticamento",
+    "options": {
+      "A": "Riscaldamento, esercizi specifici,   defaticamento.",
+      "B": "Presa, trazione, spinta, recupero",
+      "C": "Riscaldamento, fase centrale,  defaticamento e/o stretching",
+      "D": "Movimenti di transizione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 193,
+    "question": "La cultura \ndell’acqua \n\nCome si applica il principio di multilateralità \nmirata?",
+    "options": {
+      "A": "Deve conoscere il principio di   Archimede",
+      "B": "Deve avere capacità innate",
+      "C": "Deve avere una struttura fisica   adeguata",
+      "D": "Deve fare esperienze motorie   specifiche"
+    },
+    "correct": ""
+  },
+  {
+    "id": 198,
+    "question": "La cultura \ndell’acqua \n\nCosa sono gli schemi motori acquatici? \n\nstimolato, sviluppa autonomamente  \nle abilità",
+    "options": {
+      "A": "Casualmente",
+      "B": "L’individuo anche non stimolato   sviluppa le abilità acquatiche",
+      "C": "Le abilità motorie acquatiche devono   essere apprese dall’individuo",
+      "D": "Al momento del loro tesseramento   SIT"
+    },
+    "correct": ""
+  },
+  {
+    "id": 203,
+    "question": "La cultura \ndell’acqua \n\nI fattori che condizionano l’accrescimento \nsono:  \n\nmotorie per l’apprendimento di abilità \nmotorie",
+    "options": {
+      "A": "Modelli di movimento basati sugli   schemi motori",
+      "B": "Azioni motorie che realizzano una   data tecnica sportiva",
+      "C": "Elementi essenziali del movimento  facenti capo le abilità motorie",
+      "D": "Continua diversificazione degli stimolii"
+    },
+    "correct": ""
+  },
+  {
+    "id": 205,
+    "question": "La cultura \ndell’acqua \n\nIl bagaglio motorio è:",
+    "options": {
+      "A": "Capacità di organizzare una azione   motoria",
+      "B": "L’equipaggiamento dell’atleta   agonista",
+      "C": "Il vissuto emotivo legato alla pratica   sportiva",
+      "D": "Raccolta di tutte le esperienze   motorie vissute che hanno lasciato  una traccia nel sistema nervoso  centrale   Il procedimento euristico è:"
+    },
+    "correct": ""
+  },
+  {
+    "id": 216,
+    "question": "La cultura \ndell’acqua \n\nL’età biologica:",
+    "options": {
+      "A": "Insegnare solo il gesto tecnico",
+      "B": "Essere una figura di riferimento in   piano vasca",
+      "C": "Assistere alla sicurezza dei natanti",
+      "D": "Pleonastico"
+    },
+    "correct": ""
+  },
+  {
+    "id": 227,
+    "question": "La cultura \ndell’acqua \n\nLe capacità coordinative sono legate allo \nsviluppo del:",
+    "options": {
+      "A": "Acquisizione delle sole capacità   condizionali",
+      "B": "La preparazione dell’insegnante",
+      "C": "È l’utilizzo di una vasta gamma di   esercizi per le capacità condizionali",
+      "D": "Consente nella pratica di più   discipline sportive"
+    },
+    "correct": ""
+  },
+  {
+    "id": 233,
+    "question": "La cultura \ndell’acqua \n\nLo schema corporeo è:",
+    "options": {
+      "A": "La mobilità articolare",
+      "B": "Le capacità coordinative",
+      "C": "Le capacità condizionali",
+      "D": "Abilità"
+    },
+    "correct": ""
+  },
+  {
+    "id": 236,
+    "question": "La cultura \ndell’acqua \n\nLo sviluppo della competenza motoria:",
+    "options": {
+      "A": "Non è in relazione con il talento   Nella scuola nuoto vengono sviluppate  maggiormente le capacità condizionali o  quelle coordinative?   Per cultura dell’acqua si intende:   sportivo",
+      "B": "Precede il talento sportivo",
+      "C": "Coincide con il talento sportivo",
+      "D": "Segue il talento sportivo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 239,
+    "question": "La cultura \ndell’acqua \n\nPer quanti anni un allievo istruttore può \nmantenere la qualifica senza aggiornamento?",
+    "options": {
+      "A": "Buone capacità coordinative",
+      "B": "Buone capacità condizionali",
+      "C": "Buon ambientamento acquatico",
+      "D": "Struttura fisica imponente"
+    },
+    "correct": ""
+  },
+  {
+    "id": 247,
+    "question": "La cultura \ndell’acqua \n\nQuale tra i seguenti è un obiettivo specifico di \nun corso di nuoto? \n\nabilità apprese – Strutturazione di \nuna mappa motoria rigida ed \nanalitica – Sviluppo condizionale",
+    "options": {
+      "A": "Progressione didattica del dorso e   delfino",
+      "B": "Capacità condizionali e coordinative",
+      "C": "Corsi istituzionali, inquadramento   nelle società sportive, aggiornamenti  obbligatori, specializzazioni",
+      "D": "Corsi facoltativi, aggiornamenti  periodici, valutazioni intermedie"
+    },
+    "correct": ""
+  },
+  {
+    "id": 253,
+    "question": "La cultura \ndell’acqua \n\nQuali sono gli obiettivi del nucleo didattico di \nuna lezione di scuola nuoto?",
+    "options": {
+      "A": "Atleti",
+      "B": "Istruttori di nuoto",
+      "C": "Cronometristi",
+      "D": "Dirigenti sociali"
+    },
+    "correct": ""
+  },
+  {
+    "id": 257,
+    "question": "La cultura \ndell’acqua \n\nQuali sono i doveri dei tecnici?",
+    "options": {
+      "A": "L’assemblea nazionale, il presidente,  il consiglio federale, il consiglio di  presidenza, il collegio dei revisori dei  conti",
+      "B": "Le assemblee regionali, i presidenti    regionali, i comitati regionali, i collegi  regionali dei revisori dei conti, le  assemblee provinciali,  i presidenti  provinciali, i comitati provinciali, i  delegati provinciali, i fiduciari locali",
+      "C": "Parlamento, senato, corte   costituzionale",
+      "D": "Il settore istruzione tecnica, il settore  sanitario, il gruppo ufficiali gara, il  settore squadre nazionali, il settore  nuoto per tutti"
+    },
+    "correct": ""
+  },
+  {
+    "id": 267,
+    "question": "La scuola nuoto \n\nA stile libero, dopo la partenza e dopo ogni \nvirata, per quanto è consentito rimanere in \ncompleta immersione?",
+    "options": {
+      "A": "Evitare interventi pericolosi,   permettere il miglior risultato,  sfruttare l’occasione quando si  propone e accettare il futuro nelle  sue complicazioni",
+      "B": "Possibilità di ottenere precocemente   performance soddisfacenti",
+      "C": "Evitare interventi tardivi, permettere  il miglior risultato, consentire  la  gratificazione del miglioramento  evidente, evitare stress funzionali o  emotivi derivanti da un lavoro non  idoneo o dalla frustrazione di non  ottenere miglioramenti",
+      "D": "Rispettare l’allievo nel suo diritto al   divertimento, al differimento della  fatica, all’evitamento dei problemi  legati all’agonismo e alla ricerca della  prestazione precoce"
+    },
+    "correct": ""
+  },
+  {
+    "id": 275,
+    "question": "La scuola nuoto \n\nCome ci si comporta in caso di emergenza che \nrenda necessario evacuare la piscina?",
+    "options": {
+      "A": "Che sappia nuotare almeno il crawl e   il dorso",
+      "B": "Che abbia acquisito una buona   educazione respiratoria",
+      "C": "Che trascorrano almeno sei mesi di   ambientamento",
+      "D": "Che sia ben rilassato"
+    },
+    "correct": "D"
+  },
+  {
+    "id": 276,
+    "question": "La scuola nuoto \n\nCome comportarsi nel caso di una forte \nemorragia esterna?",
+    "options": {
+      "A": "Non fare nulla",
+      "B": "Mettere a sedere l’infortunato con del   Come si allertano i soccorsi del 118?",
+      "C": "Si telefona fornendo i propri dati   ghiaccio sulla testa",
+      "D": "Perdere conoscenza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 285,
+    "question": "La scuola nuoto \n\nCos’è il SIT?  \n\nanagrafici, località e caratteristiche \ndell’incidente",
+    "options": {
+      "A": "Si telefona fornendo le caratteristiche   dell’incidente e la località",
+      "B": "Si telefona fornendo i propri dati   anagrafici",
+      "C": "Si telefona fornendo informazioni   confuse",
+      "D": "Affidandosi al buon senso e fare  quello che si è sempre fatto"
+    },
+    "correct": ""
+  },
+  {
+    "id": 294,
+    "question": "La scuola nuoto \n\nCosa si prevede che un bambino sappia fare \nnella prima fase di ambientamento?",
+    "options": {
+      "A": "Il gruppo che si occupa di formare i   giudici di gara",
+      "B": "L’organizzazione sindacale dei tecnici",
+      "C": "Un ente di promozione sportiva",
+      "D": "Un organo tecnico della FIN"
+    },
+    "correct": ""
+  },
+  {
+    "id": 303,
+    "question": "La scuola nuoto \n\nDurante la fase di ambientamento l’allievo:",
+    "options": {
+      "A": "Mani che toccano il muro in modo   non contemporaneo",
+      "B": "Recupero delle braccia con le mani   fuori dall’acqua",
+      "C": "Riemergere dopo i 15 metri",
+      "D": "Mani che toccano il muro non alla   stessa altezza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 315,
+    "question": "La scuola nuoto \n\nGli esercizi nella fase della conoscenza devono \nessere:",
+    "options": {
+      "A": "La bocca",
+      "B": "La bocca ed il naso",
+      "C": "La cute",
+      "D": "Solo con il naso"
+    },
+    "correct": ""
+  },
+  {
+    "id": 320,
+    "question": "La scuola nuoto \n\nGli obiettivi finali sono:",
+    "options": {
+      "A": "Brevi e poco differenziati",
+      "B": "Brevi e molto differenziati",
+      "C": "Lunghi e ripetitivi",
+      "D": "Lunghi e molto differenziati"
+    },
+    "correct": ""
+  },
+  {
+    "id": 325,
+    "question": "La scuola nuoto \n\nGrazie a quale principio fisico il corpo umano \ngalleggia in acqua? \n\nche si possono raggiungere in tempi \nlunghi",
+    "options": {
+      "A": "Obiettivi espressi con una certa   specificità che si possono ottenere in  periodi valutabili in mesi",
+      "B": "Obiettivi espressi in operazioni   concrete raggiungibili nei tempi di  una unità didattica",
+      "C": "I brevetti tecnici",
+      "D": "Ciò che l’allievo deve sapere"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 335,
+    "question": "La scuola nuoto \n\nIl recupero delle braccia a rana è:",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "correct": ""
+  },
+  {
+    "id": 346,
+    "question": "La scuola nuoto \n\nIn quali nuotate si esegue il rollio?",
+    "options": {
+      "A": "Durante la respirazione",
+      "B": "All’inizio della trazione",
+      "C": "Alla fine della spinta",
+      "D": "Durante la fase di scivolamento"
+    },
+    "correct": ""
+  },
+  {
+    "id": 357,
+    "question": "La scuola nuoto \n\nInserire il gioco durante la lezione significa: \n\nrischio e delle conseguenze provocate \ndal proprio comportamento",
+    "options": {
+      "A": "Chi si fa carico del risarcimento   economico conseguente a un dato  comportamento",
+      "B": "L’oggetto dell’azione della   magistratura",
+      "C": "Chi accetta di assumere la   responsabilità delle proprie azioni",
+      "D": "Una"
+    },
+    "correct": ""
+  },
+  {
+    "id": 361,
+    "question": "La scuola nuoto \n\nL’analisi della situazione iniziale è la fase della \nprogrammazione didattica nella quale:",
+    "options": {
+      "A": "BLS",
+      "B": "BDSM",
+      "C": "IRS",
+      "D": "SDS"
+    },
+    "correct": ""
+  },
+  {
+    "id": 368,
+    "question": "La scuola nuoto \n\nL’istruttore nella fase della scoperta \ndovrebbe: \n\napprendimento delle nuotate in acqua",
+    "options": {
+      "A": "È molto utile perché crea i   presupposti per l’apprendimento in  acqua",
+      "B": "Risulta utile solo per l’apprendimento   delle nuotate a rana e farfalla",
+      "C": "È inutile, vista la posizione del corpo  e la diversa densità dell’aria rispetto  all’acqua",
+      "D": "Al termine della fase di trazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 370,
+    "question": "La scuola nuoto \n\nL’obiettivo principale di un corso di nuoto è:",
+    "options": {
+      "A": "Formulato in positivo",
+      "B": "Basato esclusivamente su aspetti   tecnico-didattici",
+      "C": "Limitato nel tempo.",
+      "D": "Definito grazie a criterio, razionalità,   casualità"
+    },
+    "correct": ""
+  },
+  {
+    "id": 371,
+    "question": "La scuola nuoto \n\nL’organizzazione della singola lezione:",
+    "options": {
+      "A": "Non deve mai avere il requisito   dell’estemporaneità",
+      "B": "Deve prevedere una ripetizione   sistematica di esercizi",
+      "C": "Non deve prevedere momenti di   svago, gli allievi potrebbero distrarsi  dal compito",
+      "D": "Deve prevedere lunghe pause per  consentire la rielaborazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 378,
+    "question": "La scuola nuoto \n\nLa fase propulsiva più significativa della \ngambata nel dorso è:",
+    "options": {
+      "A": "Presa, trazione, spinta e recupero",
+      "B": "Introduzione, consolidamento,   apprendimento e  conclusiva/ricreativa",
+      "C": "Pianificazione degli strumenti e dei   metodi",
+      "D": "Una procedura flessibile che controlla  e verifica il lavoro per stabilire tempi  e modi dell’intervento"
+    },
+    "correct": ""
+  },
+  {
+    "id": 384,
+    "question": "La scuola nuoto \n\nLa posizione laterale di sicurezza si adotta \nquando la persona da soccorrere:",
+    "options": {
+      "A": "Non si manifesta",
+      "B": "Si manifesta ed è bilanciata dalla   spinta idrostatica",
+      "C": "Si manifesta ed è superiore a quella   riscontrata sulla terra",
+      "D": "Risulta utile per il galleggiamento"
+    },
+    "correct": ""
+  },
+  {
+    "id": 385,
+    "question": "La scuola nuoto \n\nLa pratica della pallanuoto favorisce:",
+    "options": {
+      "A": "La socializzazione e la cooperazione,   lo sviluppo di abilità motorie",
+      "B": "Lo sviluppo della fase di egocentrismo",
+      "C": "Lo sviluppo di abilità motorie e della  muscolatura degli arti superiori",
+      "D": "L’utilizzo di ausili didattici, per   esempio il pallone"
+    },
+    "correct": ""
+  },
+  {
+    "id": 388,
+    "question": "La scuola nuoto \n\nLa respirazione nella nuotata a rana avviene:",
+    "options": {
+      "A": "Attivare il primo soccorso",
+      "B": "Gestire le conseguenze legali di un   infortunio",
+      "C": "Effettuare le manovre di rianimazione",
+      "D": "Inconsapevole e automatica"
+    },
+    "correct": ""
+  },
+  {
+    "id": 393,
+    "question": "La scuola nuoto \n\nLe distanze olimpiche a stile libero sono:",
+    "options": {
+      "A": "Si immagina come dovrà essere il   nostro allievo dopo un certo periodo  di esperienza",
+      "B": "Si definiscono le tappe della varie   progressioni didattiche",
+      "C": "Si scelgono le strategie migliori per   arrivare agli obiettivi",
+      "D": "Si valutano i risultati ottenuti"
+    },
+    "correct": ""
+  },
+  {
+    "id": 398,
+    "question": "La scuola nuoto \n\nLe remate del nuoto sincronizzato nella scuola \nnuoto sono utili per: \n\nconsolidamento",
+    "options": {
+      "A": "Gioco, scoperta e conoscenza",
+      "B": "Lettura e studio",
+      "C": "Gioco, conoscenza e studio",
+      "D": "Subiscono piccole pause per   incrementi di forza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 407,
+    "question": "La scuola nuoto \n\nNel crawl:",
+    "options": {
+      "A": "Esercizi specifici   dell’aquaswimtraining",
+      "B": "Tecniche specifiche del nuoto per   salvamento",
+      "C": "Andature eseguite con gli arti   inferiori ai fini dell’avanzamento",
+      "D": "Movimenti degli arti superiori utili per   il mantenimento dell’equilibrio"
+    },
+    "correct": ""
+  },
+  {
+    "id": 412,
+    "question": "La scuola nuoto \n\nNel dorso la coordinazione respiratoria:",
+    "options": {
+      "A": "L’azione propulsiva è ripartita in   modo uguale tra gambe e braccia",
+      "B": "Braccia e gambe contribuiscono in  egual maniera alla propulsione",
+      "C": "È importante la posizione del gomito  alto e avanzato nella fase di trazione",
+      "D": "Tra spinta e recupero, in determinate  condizioni è preferibile effettuare una  piccola pausa"
+    },
+    "correct": ""
+  },
+  {
+    "id": 418,
+    "question": "La scuola nuoto \n\nNel nuoto sincronizzato la posizione \ndell’alligatore si effettua: \n\nnuotatore",
+    "options": {
+      "A": "Con il palmo della mano rivolto verso   l’esterno",
+      "B": "Con il palmo rivolto verso il basso",
+      "C": "Contrapposta",
+      "D": "Parallela"
+    },
+    "correct": ""
+  },
+  {
+    "id": 419,
+    "question": "La scuola nuoto \n\nNel processo di ambientamento si segue quale \nordine?",
+    "options": {
+      "A": "Immersione-scivolamento-  galleggiamento-rilassamento- educazione respiratoria",
+      "B": "Immersione-rilassamento- scivolamento-educazione  respiratoria-galleggiamento",
+      "C": "Educazione respiratoria-  galleggiamento-rilassamento- scivolamento-immersione",
+      "D": "Immersione-rilassamento-educazione   respiratoria-galleggiamento- scivolamento"
+    },
+    "correct": ""
+  },
+  {
+    "id": 427,
+    "question": "La scuola nuoto \n\nNell’insegnamento della farfalla è bene \nprocedere: \n\ndal bordo o dal blocco",
+    "options": {
+      "A": "Non tuffarsi",
+      "B": "Trattenere l’aria più possibile",
+      "C": "Si propongono attività uguali a quelle   dei bambini",
+      "D": "Non è necessario utilizzare la vasca   didattica"
+    },
+    "correct": ""
+  },
+  {
+    "id": 439,
+    "question": "La scuola nuoto \n\nNella farfalla:",
+    "options": {
+      "A": "Rana",
+      "B": "Crawl",
+      "C": "Farfalla",
+      "D": "Dorso"
+    },
+    "correct": ""
+  },
+  {
+    "id": 445,
+    "question": "La scuola nuoto \n\nNella fase iniziale dell’insegnamento della \nnuotata a crawl è più importante verificare:",
+    "options": {
+      "A": "Si incontra il problema da risolvere",
+      "B": "Si sperimenta la soluzione",
+      "C": "Si memorizza la soluzione",
+      "D": "Si attende un’illuminazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 450,
+    "question": "La scuola nuoto \n\nNella nuotata a crawl, per ottimizzare la \ntecnica, la mano dovrebbe uscire:",
+    "options": {
+      "A": "Presa/appoggio, trazione, spinta,   recupero",
+      "B": "Spinta dal bordo, gambata a delfino,  azione delle braccia, recupero,  gambata rana",
+      "C": "Spinta dal bordo, bracciata, colpo di  gambe a delfino, recupero delle  braccia, gambata rana",
+      "D": "È importante perché questa struttura  svolge il ruolo di asse portante per il  capo, il tronco e per gli arti inferiori"
+    },
+    "correct": "B"
+  },
+  {
+    "id": 457,
+    "question": "La scuola nuoto \n\nNella nuotata a farfalla:",
+    "options": {
+      "A": "Propulsiva",
+      "B": "Stabilizzatrice",
+      "C": "Liberatoria",
+      "D": "Alternativa"
+    },
+    "correct": ""
+  },
+  {
+    "id": 458,
+    "question": "La scuola nuoto \n\nNella nuotata a rana l’inspirazione avviene \nquando:",
+    "options": {
+      "A": "Sia gli arti inferiori che quelli   superiori sono completamente distesi",
+      "B": "Le spalle si trovano sopra la   superficie dell’acqua",
+      "C": "Le braccia sono distese e le gambe   sono flesse",
+      "D": "Le mani sono in fase di   appoggio/presa"
+    },
+    "correct": ""
+  },
+  {
+    "id": 461,
+    "question": "La scuola nuoto \n\nNella nuotata a rana, la respirazione è: \n\nbraccia",
+    "options": {
+      "A": "Alla fine del recupero delle braccia",
+      "B": "Quando il corpo è in completa   estensione",
+      "C": "Trazione, spinta, recupero, presa",
+      "D": "Spinta, trazione, recupero"
+    },
+    "correct": ""
+  },
+  {
+    "id": 463,
+    "question": "La scuola nuoto \n\nNella nuotata con trasporto del pericolante \nquale tipo di battuta gambe è preferibile \nutilizzare?",
+    "options": {
+      "A": "Asincroni",
+      "B": "Sott’acqua",
+      "C": "Simultaneamente",
+      "D": "Simmetricamente"
+    },
+    "correct": ""
+  },
+  {
+    "id": 474,
+    "question": "La scuola nuoto \n\nNella rana la respirazione è:",
+    "options": {
+      "A": "Appoggio/presa, trazione e spinta",
+      "B": "Trazione e spinta",
+      "C": "Appoggio/presa e spinta",
+      "D": "Trazione, spinta, recupero"
+    },
+    "correct": ""
+  },
+  {
+    "id": 476,
+    "question": "La scuola nuoto \n\nNella rana:",
+    "options": {
+      "A": "La Spinta",
+      "B": "La Trazione",
+      "C": "Il recupero",
+      "D": "La remata verso l’interno"
+    },
+    "correct": ""
+  },
+  {
+    "id": 483,
+    "question": "La scuola nuoto \n\nObblighi dell’istruttore:",
+    "options": {
+      "A": "Distesa in linea con l’avambraccio",
+      "B": "A martello",
+      "C": "Muovere le braccia",
+      "D": "Espirare"
+    },
+    "correct": ""
+  },
+  {
+    "id": 486,
+    "question": "La scuola nuoto \n\nPer evitare incidenti l’istruttore non deve mai: \n\nprogressioni didattiche prestabilite",
+    "options": {
+      "A": "Proporre esercizi sempre più difficili",
+      "B": "Lavorare seguendo il principio della   casualità",
+      "C": "Avere ben chiari gli obiettivi che si   vogliono perseguire",
+      "D": "Trattenere l’aria"
+    },
+    "correct": ""
+  },
+  {
+    "id": 488,
+    "question": "La scuola nuoto \n\nPer facilitare il galleggiamento gli arti devono \nessere",
+    "options": {
+      "A": "Distrarsi",
+      "B": "Voltare le spalle agli allievi",
+      "C": "Assentarsi",
+      "D": "Tutte le voci precedenti"
+    },
+    "correct": ""
+  },
+  {
+    "id": 491,
+    "question": "La scuola nuoto \n\nPer quale distanza massima è permesso ad un \nconcorrente di rimanere completamente \nimmerso dopo la partenza e dopo ogni virata \nnelle gare di stile libero dorso e farfalla? \nPer quale motivo è opportuno prevedere \nl’insegnamento della farfalla come ultimo dei \nquattro stili?",
+    "options": {
+      "A": "Tra maschi e femmine",
+      "B": "Per livello tecnico/capacità",
+      "C": "Per simpatia",
+      "D": "12,5  metri"
+    },
+    "correct": ""
+  },
+  {
+    "id": 496,
+    "question": "La scuola nuoto \n\nPerché è importante conoscere le tecniche di \nprimo soccorso? \n\ninnalzamento delle spalle",
+    "options": {
+      "A": "Per effettuare una trazione più   efficace",
+      "B": "Per non incorrere in una squalifica",
+      "C": "Nuoto in acque libere-tuffi da grandi   altezze",
+      "D": "Nuoto-pallanuoto-nuoto sincronizzato"
+    },
+    "correct": ""
+  },
+  {
+    "id": 504,
+    "question": "La scuola nuoto \n\nQual è il momento in cui è più probabile possa \naccadere un incidente in piscina?",
+    "options": {
+      "A": "Per imparare a raccogliere gli oggetti   dal fondo ed essere capaci di  immergere le testa",
+      "B": "Per conoscere lo spazio sottostante e  sentire che l’acqua spinge verso l’alto",
+      "C": "Perché è piacevole ed insegna a   soffiare",
+      "D": "Non è opportuno svolgere questo tipo   di esercitazioni"
+    },
+    "correct": ""
+  },
+  {
+    "id": 505,
+    "question": "La scuola nuoto \n\nQual è l’elemento indispensabile per eseguire \nun tuffo?",
+    "options": {
+      "A": "Saltare più in alto possibile",
+      "B": "Controllare lo sbilanciamento in   avanti",
+      "C": "Saper trattenere il respiro (apnea)",
+      "D": "Tenere il naso chiuso     FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 518,
+    "question": "La scuola nuoto \n\nQual è un connotato che deve caratterizzare il \nmodello didattico della scuola nuoto per \nadulti?",
+    "options": {
+      "A": "Battuta di gambe",
+      "B": "Bracciata",
+      "C": "Scivolo",
+      "D": "Respirazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 530,
+    "question": "La scuola nuoto \n\nQuali accorgimenti vanno adottati per \nsvolgere in sicurezza la prima lezione in acqua \nalta?",
+    "options": {
+      "A": "L’utilizzo delle tecniche di pallanuoto",
+      "B": "Lo spirito di squadra",
+      "C": "L’ideazione e attivazione di strategie   tattiche",
+      "D": "L’ampliamento delle abilità motorie"
+    },
+    "correct": ""
+  },
+  {
+    "id": 537,
+    "question": "La scuola nuoto \n\nQuali sono i benefici della ginnastica \neducativa e prenatatoria?",
+    "options": {
+      "A": "Nessuna",
+      "B": "Munirsi di fischietto",
+      "C": "Si ordinano gli allievi in fila",
+      "D": "Si ordinano gli allievi in fila e si  controlla che l’area sia sgombra"
+    },
+    "correct": ""
+  },
+  {
+    "id": 542,
+    "question": "La scuola nuoto \n\nQuali sono le distanze di gara a rana in vasca \nda 25m? \n\nmanuale, resistenza alla velocità",
+    "options": {
+      "A": "Velocità, mobilità articolare,   resistenza alla forza",
+      "B": "Compattezza, solidità, abnegazione",
+      "C": "Cadute, urti, affondamenti",
+      "D": "Idrocuzione, colpo di calore, arresto   cardiaco"
+    },
+    "correct": ""
+  },
+  {
+    "id": 546,
+    "question": "La scuola nuoto \n\nQuali sono le principali caratteristiche della \nbracciata a rana?",
+    "options": {
+      "A": "100, 200, 400  metri",
+      "B": "50, 100, 200, 400  metri",
+      "C": "100, 200, 4x100 metri",
+      "D": "100, 200 metri"
+    },
+    "correct": ""
+  },
+  {
+    "id": 551,
+    "question": "La scuola nuoto \n\nQuali tra quelli elencati non sono criteri di \nselezione?",
+    "options": {
+      "A": "Nuotatore stanco, tuck,  appoggio/pressione",
+      "B": "Nuotatore stanco, trasporto laterale,  presa al capo, presa a ranetta",
+      "C": "Nuotatore stanco, presa al petto,   presa al capo, trasporto laterale",
+      "D": "Presa, trazione, spinta, recupero"
+    },
+    "correct": ""
+  },
+  {
+    "id": 554,
+    "question": "La scuola nuoto \n\nQuando s’inserisce la respirazione nella \nbracciata a rana?",
+    "options": {
+      "A": "Quando l’allievo ha imparato la  bracciata in forma grezza",
+      "B": "Subito, durante la didattica della   bracciata",
+      "C": "In qualsiasi momento",
+      "D": "Quando l’allievo immerge il capo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 556,
+    "question": "La scuola nuoto \n\nQuando si verifica il colpo di calore?",
+    "options": {
+      "A": "Appena l’allievo ha acquisito una   buona padronanza dell’acqua.",
+      "B": "Quando l’allievo si sa tuffare",
+      "C": "Quando l’allievo galleggia sul petto e   sul dorso, affonda e si sa spostare  con il corpo rilassato",
+      "D": "Quando l’allievo sa rimanere almeno"
+    },
+    "correct": ""
+  },
+  {
+    "id": 30,
+    "question": "secondi in apnea",
+    "options": {
+      "A": "In caso di presenza di ossigeno",
+      "B": "In luoghi molto assolati",
+      "C": "In ambienti particolarmente noiosi",
+      "D": "In ambienti eccessivamente caldi"
+    },
+    "correct": ""
+  },
+  {
+    "id": 558,
+    "question": "La scuola nuoto \n\nQuanti giocatori della stessa squadra sono in \ncampo contemporaneamente durante una \npartita di pallanuoto ufficiale?",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "5",
+      "D": "4"
+    },
+    "correct": ""
+  },
+  {
+    "id": 562,
+    "question": "La scuola nuoto \n\nSe un allievo non ha ancora acquisito la \ncorretta posizione di scivolamento prono e \nsupino, è corretto introdurre le prime \npropulsioni degli arti inferiori?",
+    "options": {
+      "A": "Per i tempi di inspirazione ed   espirazione",
+      "B": "Per il differente utilizzo di bocca/naso",
+      "C": "Per le difficoltà nell’inspirazione, in   quanto il viso deve uscire dall’acqua",
+      "D": "Perché l’espirazione è forzata in  quanto deve vincere la maggior  pressione dell’acqua"
+    },
+    "correct": ""
+  },
+  {
+    "id": 565,
+    "question": "La scuola nuoto \n\nSono esercizi per imparare a controllare la \nrespirazione:",
+    "options": {
+      "A": "Squalifica per nuotata irregolare",
+      "B": "Squalifica per partenza anticipata",
+      "C": "Nessuna",
+      "D": "Viene deferito agli organi competenti"
+    },
+    "correct": ""
+  },
+  {
+    "id": 567,
+    "question": "La scuola nuoto \n\nSono esercizi per imparare a immergersi: \n\ncon aiuti, immersioni in \nsemicapovolta, raccolta di oggetti sul \nfondo",
+    "options": {
+      "A": "Stare fermi in posizione verticale,   stare fermi in posizione raggruppata,  stare fermi in posizione rovesciata,  passare da una posizione ad un’altra  senza fare sforzi",
+      "B": "Saltare in acqua, riprodurre una  posizione in aria, tuffarsi da  posizione in ginocchio, tuffarsi di  testa",
+      "C": "Tuffi dal blocco, apnee prolungate",
+      "D": "Gioco dei nomi, ricognizioni della   vasca, esercizi di movimento in vasca  piccoli, spostamenti lungo il bordo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 571,
+    "question": "La scuola nuoto \n\nSono esercizi per la sensopercezione in \nacqua: \n\ncon aiuti, immersioni in \nsemicapovolta, raccolta di oggetti sul \nfondo",
+    "options": {
+      "A": "Training autogeno, visualizzazione   mentale",
+      "B": "Aprire gli occhi sott’acqua, sentire  sott’acqua, toccare il compagno e  copiare la posizione",
+      "C": "Saltare in acqua, riprodurre una  posizione in aria, tuffarsi da  posizione in ginocchio, tuffarsi di  testa",
+      "D": "Gioco dei nomi, ricognizioni della   vasca, esercizi di movimento in vasca  piccoli, spostamenti lungo il bordo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 572,
+    "question": "La scuola nuoto \n\nSono obiettivi intermedi dell’ambientamento:",
+    "options": {
+      "A": "Avvicinamento all’acqua,   scivolamenti e insegnamento del  nuoto",
+      "B": "Immersione, respirazione,  spostamenti in acqua",
+      "C": "Pagamento della quota mensile,  consegna del certificato medico",
+      "D": "Accoglienza, percepire in acqua,   controllare la respirazione, controllare il  galleggiamento, sapersi  immergere,sapersi spostare, saltare in  acqua e tuffarsi    FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 579,
+    "question": "La scuola nuoto \n\nUn esercizio è riuscito quando:",
+    "options": {
+      "A": "50, 100, 200 metri",
+      "B": "4x100 metri",
+      "C": "100, 200, 400 metri",
+      "D": "200, 400 metri"
+    },
+    "correct": ""
+  },
+  {
+    "id": 584,
+    "question": "Metodologia \n\nApprendiamo movimenti consapevolmente \nquando:",
+    "options": {
+      "A": "Sì",
+      "B": "Sì, se dimostra di essere tesserato   FIN da almeno 10 anni",
+      "C": "Sì, se è stato tesserato come   agonista",
+      "D": "No"
+    },
+    "correct": ""
+  },
+  {
+    "id": 586,
+    "question": "Metodologia \n\nApprendiamo movimenti per imitazione \nquando: \n\nmentre siamo in azione",
+    "options": {
+      "A": "L’istruttore guida un nostro   movimento",
+      "B": "Ripetiamo soluzioni che   precedentemente avevano recato un  beneficio",
+      "C": "Copiamo le soluzioni di un altro",
+      "D": "Intuiamo un movimento nuovo   mentre siamo in azione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 587,
+    "question": "Metodologia \n\nApprendiamo movimenti per prove ed errori \nquando:",
+    "options": {
+      "A": "Copiamo le soluzioni di un altro",
+      "B": "Intuiamo un movimento nuovo   mentre siamo in azione",
+      "C": "L’istruttore guida un nostro   movimento",
+      "D": "Ci rappresentiamo un movimento e  lo riproduciamo individuando come  punti di riferimento elementi  percettivi    FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 589,
+    "question": "Metodologia \n\nChe cos’è la capacità di resistenza? \n\nnei dettagli.",
+    "options": {
+      "A": "Stabilità nei dettagli e variabilità nella   struttura",
+      "B": "Non esistono caratteristiche comuni",
+      "C": "La capacità di resistere alla fatica  nell’eseguire molte volte un  medesimo gesto",
+      "D": "La capacità di resistere alla fatica in   esercitazioni di lunga durata"
+    },
+    "correct": ""
+  },
+  {
+    "id": 597,
+    "question": "Metodologia \n\nCom’è classificabile una virata nel nuoto? \n\nl’incremento delle capacità \ncoordinative",
+    "options": {
+      "A": "Una tecnica basata sulla respirazione   per compensare il consumo di  ossigeno dopo una seduta di  allenamento",
+      "B": "Una capacità condizionale",
+      "C": "Un principio dell’allenamento",
+      "D": "Ipercorrezione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 599,
+    "question": "Metodologia \n\nCome si può definire il carico fisico?",
+    "options": {
+      "A": "Con la preacrobatica intensiva",
+      "B": "Con il metodo continuo",
+      "C": "Con il metodo delle ripetizioni in serie",
+      "D": "Con diverse serie di tuffi di partenza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 606,
+    "question": "Metodologia \n\nCorretta procedura di correzione dell’errore: \n\neducativa e coordinativa",
+    "options": {
+      "A": "Sport educativo con spiccate capacità   condizionali e coordinative",
+      "B": "Sport preventivo ai paramorfismi, di   resistenza alla forza e alla velocità",
+      "C": "Sport ciclico di resistenza alla forza  ad elevata valenza coordinativa",
+      "D": "Con un lavoro molto ripetitivo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 608,
+    "question": "Metodologia \n\nCos’è il tono muscolare?",
+    "options": {
+      "A": "La capacità di controllare e   monitorare il proprio corpo e  l’ambiente circostante",
+      "B": "L’insieme dei processi emotivi,  cognitivi e motivazionali",
+      "C": "L’insieme dei processi emotivi e   cognitivi",
+      "D": "La capacità di saper controllare la  fatica durante ripetuti impegni di  forza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 613,
+    "question": "Metodologia \n\nCosa s’intende per capacità di reazione? \n\ngarantisce di effettuare sforzi di \nlunga durata nella massima \neconomia delle funzioni",
+    "options": {
+      "A": "La capacità coordinativa grazie alla  quale possiamo aumentare la  frequenza dei nostri movimenti",
+      "B": "La capacità motoria  che assicura di  tollerare a lungo la fatica resistendo  all’accumulo dell’acido lattico  prodotto",
+      "C": "La capacità tipica del velocista",
+      "D": "Un sistema gratificante per gli allievi"
+    },
+    "correct": ""
+  },
+  {
+    "id": 614,
+    "question": "Metodologia \n\nCosa s’intende per densità?",
+    "options": {
+      "A": "La quantità di materia presente in un   volume",
+      "B": "la forza esercitata da un fluido in   quiete su ogni superficie a contatto  con esso",
+      "C": "La viscosità dell’acqua",
+      "D": "È quella forza che si oppone al   movimento di un corpo in un fluido    FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 616,
+    "question": "Metodologia \n\nCosa s’intende per età funzionale? \n\nuna posizione",
+    "options": {
+      "A": "I movimenti che consentono la   stabilità",
+      "B": "La postura che si assume",
+      "C": "La stabilità emotiva",
+      "D": "L’espressione dell’interazione tra età   biologica e quella psicologica"
+    },
+    "correct": ""
+  },
+  {
+    "id": 620,
+    "question": "Metodologia \n\nCosa s’intende per forza rapida?",
+    "options": {
+      "A": "Capacità di resistere alla fatica con la   maggior rapidità possibile",
+      "B": "Capacità di resistere alla rapidità con   la maggior forza possibile",
+      "C": "Capacità di produrre una forza da   elevata a massima nel più breve  tempo possibile",
+      "D": "Si sviluppa nei bambini di massimo 6   anni   Cosa s’intende per indipendenza segmentarla?"
+    },
+    "correct": ""
+  },
+  {
+    "id": 621,
+    "question": "Metodologia \n\nCosa si intende per resistenza alla forza? \n\nvolume",
+    "options": {
+      "A": "La forza esercitata da un fluido in   quiete su ogni superficie a contatto  con esso",
+      "B": "La viscosità dell’acqua",
+      "C": "È quella forza che si oppone al   movimento di un corpo in un fluido",
+      "D": "La forza più elevata che il sistema  neuromuscolare può esprimere"
+    },
+    "correct": ""
+  },
+  {
+    "id": 623,
+    "question": "Metodologia \n\nCosa sono i fondamentali tecnici?",
+    "options": {
+      "A": "Tecniche di nuoto formatesi con   numerose ripetizioni automatiche",
+      "B": "Fattori che determinano la capacità di   apprendimento",
+      "C": "Azioni motorie automatizzate   mediante ripetizioni consapevoli",
+      "D": "Tecniche natatorie di atleti evoluti   Cosa sono le abilità motorie?"
+    },
+    "correct": ""
+  },
+  {
+    "id": 631,
+    "question": "Metodologia \n\nDurante la fase di apprendimento motorio \ndella coordinazione grezza, quali aspetti degli \nelementi fondamentali del movimento bisogna \ntenere in considerazione? \nÈ giusto richiedere sin dall’inizio l’esecuzione \nad alta velocità di nuotate grezze?",
+    "options": {
+      "A": "Ampiezza e continuità",
+      "B": "Forza e velocità",
+      "C": "Precisione e perfezione",
+      "D": "Motivazione e condizione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 632,
+    "question": "Metodologia \n\nFra i modelli di allenamento che cosa indica la \nsigla C2?",
+    "options": {
+      "A": "Sì, sempre",
+      "B": "Sì, ma solo con allievi molto   coordinati",
+      "C": "No, perché non è ancora stata   raggiunta la piena indipendenza  segmentaria",
+      "D": "Tolleranza al lattato"
+    },
+    "correct": ""
+  },
+  {
+    "id": 639,
+    "question": "Metodologia \n\nGli esercizi di coordinazione devono essere \nrapportati: \n\ndell’allenamento svolto",
+    "options": {
+      "A": "Sono transitori per quanto riguardano   le capacità condizionali",
+      "B": "Rispettano eterocronismi differenti",
+      "C": "Tutte le precedenti",
+      "D": "Primari e secondari"
+    },
+    "correct": ""
+  },
+  {
+    "id": 647,
+    "question": "Metodologia \n\nIl carico esterno è misurabile con:",
+    "options": {
+      "A": "Ampiezza e frequenza della bracciata",
+      "B": "Cura dei giusti angoli e traiettorie",
+      "C": "Recupero rilassato e giusta posizione   del capo",
+      "D": "Cura della continuità delle azioni,  corretto ritmo ed ampiezza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 648,
+    "question": "Metodologia \n\nIl carico fisico è:",
+    "options": {
+      "A": "L’insieme degli stimoli di allenamento   che non provocano la risposta  adattativa dell’organismo",
+      "B": "L’insieme degli stimoli di allenamento",
+      "C": "stimoli di allenamento che non fanno   riferimento all’intervallo di recupero",
+      "D": "L’insieme degli stimoli di allenamento   che non fanno riferimento alla  frequenza settimanale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 650,
+    "question": "Metodologia \n\nIl galleggiamento del corpo avviene quando:",
+    "options": {
+      "A": "Il suo peso specifico è minore del   peso specifico dell’acqua",
+      "B": "Il suo peso specifico è maggiore del   peso specifico dell’acqua",
+      "C": "Si esercita una pressione verso il   basso utilizzando movimenti di  remata",
+      "D": "Vengono applicati sostegni al   baricentro   Il massimo livello di coordinazione è:"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 654,
+    "question": "Metodologia \n\nIl movimento volontario in acqua: \n\nlunghe distanze",
+    "options": {
+      "A": "Quello stabilito dal regolamento   tecnico",
+      "B": "Quello che consente nuovi e più fini   movimenti",
+      "C": "Quello che si riscontra nella fase  della coordinazione grezza",
+      "D": "Interessa i substrati ATP+CP"
+    },
+    "correct": ""
+  },
+  {
+    "id": 655,
+    "question": "Metodologia \n\nIl perfezionamento della tecnica si propone di:",
+    "options": {
+      "A": "Rendere più armonico il gesto   natatorio",
+      "B": "Aumentare l’efficacia della   propulsione",
+      "C": "Rendere lo stile più adeguato al   regolamento federale",
+      "D": "Rendere la nuotata esteticamente   gradevole    FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 664,
+    "question": "Metodologia \n\nIn cosa consiste lo schema corporeo?",
+    "options": {
+      "A": "Ad ogni azione corrisponde una  reazione uguale e contraria",
+      "B": "E=mc^2",
+      "C": "Quando avviene un aumento nella  pressione in un punto di un fluido  confinato, tale aumento viene  trasmesso anche ad ogni punto del  contenitore",
+      "D": "Un corpo immerso in un fluido riceve  una spinta verticale, dal basso verso  l’alto, pari al peso del fluido da esso  spostato"
+    },
+    "correct": ""
+  },
+  {
+    "id": 676,
+    "question": "Metodologia \n\nL’attivazione di un sistema energetico \npiuttosto che un altro dipende:",
+    "options": {
+      "A": "C3",
+      "B": "B1",
+      "C": "A2",
+      "D": "C2"
+    },
+    "correct": ""
+  },
+  {
+    "id": 685,
+    "question": "Metodologia \n\nL’organizzazione delle sensazioni relative al \nproprio corpo in rapporto con i dati del mondo \nesterno definisce:",
+    "options": {
+      "A": "Essere considerata uno svago",
+      "B": "Avere influenza sul piano fisico ma   non su quello cognitivo",
+      "C": "Migliorare l’immagine corporea",
+      "D": "(Solo negli sport di squadra)   Sviluppare l’ambito socio-affettivo e  relazionale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 688,
+    "question": "Metodologia \n\nLa diminuzione della frequenza cardiaca a \nriposo è sinonimo di:",
+    "options": {
+      "A": "Mantenere o riacquistare con il corpo  una posizione stabile in differenti  situazioni statiche o dinamiche",
+      "B": "Compiere atti motori utilizzando la  massima escursione articolare",
+      "C": "Regolare e dosare il complesso degli  impegni muscolari onde ottenere  l’azione con rapidità, precisione e  armonia",
+      "D": "Ottimizzare il rapporto peso/potenza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 690,
+    "question": "Metodologia \n\nLa fase della coordinazione fine:",
+    "options": {
+      "A": "Consente un movimento più fluido,   armonico e compiuto",
+      "B": "Non conosce momenti di stasi",
+      "C": "Non è influenzata da fattori di   disturbo",
+      "D": "È l’ultimo stadio del processo di   apprendimento   La fase della coordinazione grezza:"
+    },
+    "correct": ""
+  },
+  {
+    "id": 695,
+    "question": "Metodologia \n\nLa frequenza cardiaca: \n\ncomprensione del compito motorio",
+    "options": {
+      "A": "Non è subordinata alla dimostrazione   pratica",
+      "B": "Migliora se non si effettuano  ripetizioni riuscite e corrette",
+      "C": "È secondo una capacità coordinativa   speciale",
+      "D": "La fase in cui la rappresentazione del  movimento diventa più completa"
+    },
+    "correct": ""
+  },
+  {
+    "id": 696,
+    "question": "Metodologia \n\nLa lentezza della nuotata a rana è \nprevalentemente dovuta a:",
+    "options": {
+      "A": "Extrarotazione dei piedi durante il   colpo di gambe",
+      "B": "Mancanza della fase di spinta degli   arti inferiori",
+      "C": "Recupero subacqueo degli arti   inferiori",
+      "D": "Alternanza delle azioni propulsive su  un assetto di galleggiamento non  ideale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 704,
+    "question": "Metodologia \n\nLa prestazione motoria dipende da: \n\nampi",
+    "options": {
+      "A": "La capacità di eseguire movimenti   con la massima ampiezza",
+      "B": "La capacità di eseguire movimenti   con la massima velocità",
+      "C": "Una circostanza che aumenta  l’economia del gesto e facilita  l’affaticamento",
+      "D": "La capacità di compiere azioni   rapidamente"
+    },
+    "correct": ""
+  },
+  {
+    "id": 705,
+    "question": "Metodologia \n\nLa programmazione consente di:",
+    "options": {
+      "A": "Definire procedure e mezzi per  favorire l’apprendimento",
+      "B": "Definire la crescita della personalità   dell’allievo",
+      "C": "Abbreviare la progressione didattica",
+      "D": "Programmare un ruolo più attivo   dell’allievo più dotato"
+    },
+    "correct": ""
+  },
+  {
+    "id": 707,
+    "question": "Metodologia \n\nLa resistenza d’onda è dovuta:",
+    "options": {
+      "A": "Alla particolare resistenza della   superficie dell’acqua.",
+      "B": "Ai movimenti circolari dell’acqua che   risucchiano il corpo.",
+      "C": "Ai movimenti superficiali dell’acqua   che condizionano l’avanzata. del  corpo",
+      "D": "Alla percentuale di massa grassa del   nuotatore   La resistenza di attrito è dovuta:"
+    },
+    "correct": ""
+  },
+  {
+    "id": 713,
+    "question": "Metodologia \n\nLa sensazione è: \n\nperpendicolare all’asse di \navanzamento",
+    "options": {
+      "A": "Allo sfregamento del corpo con le   molecole d’acqua",
+      "B": "Ai movimenti superficiali dell’acqua   che condizionano l’avanzata. del  corpo",
+      "C": "Alla percentuale di massa grassa del   nuotatore",
+      "D": "Alla particolare resistenza della   superficie dell’acqua"
+    },
+    "correct": ""
+  },
+  {
+    "id": 716,
+    "question": "Metodologia \n\nLa supercompensazione è:",
+    "options": {
+      "A": "Un’attività conoscitiva che permette   di percepire gli stimoli provenienti  dagli analizzatori",
+      "B": "Un esercizio per migliorare la   sensibilità degli allievi",
+      "C": "Una capacità condizionale",
+      "D": "Un insieme di stimoli atti a migliorare   la prestazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 719,
+    "question": "Metodologia \n\nLa tecnica natatoria ottimale è:",
+    "options": {
+      "A": "Stabile nella struttura e variabile nei   opposte",
+      "B": "Un braccio entri in acqua prima   dell’inizio della parte finale di spinta  dell’altro",
+      "C": "La velocità condizioni le fasi della   bracciata",
+      "D": "Siano deliberamente escluse   esercitazioni sulla respirazione (il  capo è emerso)"
+    },
+    "correct": ""
+  },
+  {
+    "id": 729,
+    "question": "Metodologia \n\nLe capacità coordinative generali riguardano:",
+    "options": {
+      "A": "La capacità di eseguire un gesto nel   minor tempo possibile",
+      "B": "La capacità che ci permette di essere   rapidi",
+      "C": "La capacità che ci permette di   coordinare i movimenti",
+      "D": "Una capacità coordinativi"
+    },
+    "correct": ""
+  },
+  {
+    "id": 731,
+    "question": "Metodologia \n\nLe capacità coordinative:",
+    "options": {
+      "A": "Controllano, regolano ed organizzano   il movimento",
+      "B": "Sono legate ad aspetti antropometrici   ed energetici",
+      "C": "Sono legate al sistema nervoso  centrale ma non periferico",
+      "D": "Controllano primariamente il   movimento di arti inferiori e superiori   Le capacità motorie sono classificate in:"
+    },
+    "correct": ""
+  },
+  {
+    "id": 734,
+    "question": "Metodologia \n\nLe capacità sensopercettive sono la base per \nla costruzione della: \n\ncondizionali",
+    "options": {
+      "A": "Coordinative e condizionali",
+      "B": "Coordinative, condizionali ed   intermedie",
+      "C": "Capacità di compiere o inibire   movimenti",
+      "D": "Apprendimento motorio"
+    },
+    "correct": ""
+  },
+  {
+    "id": 735,
+    "question": "Metodologia \n\nLe esercitazioni sulla multilateralità \nincrementano:",
+    "options": {
+      "A": "Lo sviluppo condizionale",
+      "B": "Lo sviluppo coordinativo",
+      "C": "I fattori allenanti",
+      "D": "La mobilità articolare dei distretti   coinvolti"
+    },
+    "correct": ""
+  },
+  {
+    "id": 745,
+    "question": "Metodologia \n\nNel nuoto la tecnica ha come obiettivo:",
+    "options": {
+      "A": "Coordinazione grezza, coordinazione   fine e disponibilità variabile",
+      "B": "Iniziale, intermedia e finale",
+      "C": "Intensità, densità, volume",
+      "D": "Sono legate all’attività degli   analizzatori"
+    },
+    "correct": ""
+  },
+  {
+    "id": 746,
+    "question": "Metodologia \n\nNel nuoto quali sono le articolazioni più \nstimolate?",
+    "options": {
+      "A": "Polso, gomito, ginocchio e tibio-  tarsica   Nel rapporto tra capacità e abilità motorie:",
+      "B": "L’apprendimento delle abilità motorie",
+      "C": "Falangi, gomito, coxo-femorale",
+      "D": "SNC"
+    },
+    "correct": ""
+  },
+  {
+    "id": 755,
+    "question": "Metodologia \n\nNella fase di spinta nel dorso, il palmo della \nmano è rivolto \n\nprecede quello delle capacità \ncoordinative",
+    "options": {
+      "A": "Le abilità motorie si basano   esclusivamente sulle capacità  condizionali",
+      "B": "Le abilità motorie si costruiscono sulle   capacità motorie ma il loro esercizio  aiuta lo sviluppo di queste ultime",
+      "C": "Non esistono rapporti strutturali tra   capacità ed abilità motorie",
+      "D": "Forza massimale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 756,
+    "question": "Metodologia \n\nNella fase subacquea a rana dopo la virata la \ncorretta sequenza dei movimenti è:",
+    "options": {
+      "A": "Presa, trazione, spinta, recupero",
+      "B": "Spinta dal bordo, azione di braccia   gambata rana recupero delle braccia",
+      "C": "Spinta dal bordo, gambata a delfino,  azione delle braccia, recupero,  gambata rana",
+      "D": "Spinta dal bordo, bracciata, colpo di  gambe a delfino recupero delle  braccia, gambata rana     FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 765,
+    "question": "Metodologia \n\nNella realizzazione del progetto d’azione, \nall’interno della programmazione dello \nschema motorio, possiamo affermare che: \n\nrecupero, di sfiorare l’acqua per non \nperdere il contatto con la stessa",
+    "options": {
+      "A": "Effettuare l’ultima parte della passata   subacquea con un azione accelerata",
+      "B": "Consentire al braccio di guidare il   recupero",
+      "C": "Consentire alla mano, durante il  recupero, di sfiorare l’acqua per  prepararsi alla fase di presa",
+      "D": "Prima che l’arto opposto sia entrato   in acqua"
+    },
+    "correct": ""
+  },
+  {
+    "id": 776,
+    "question": "Metodologia \n\nPer carico fisico esterno, intendiamo \n\nossigeno",
+    "options": {
+      "A": "Tolleranza al lattato",
+      "B": "Velocità submassimale",
+      "C": "Forza rapida",
+      "D": "Resistenza alla forza"
+    },
+    "correct": ""
+  },
+  {
+    "id": 779,
+    "question": "Metodologia \n\nPer incrementare il carico si varia prima: \n\ndell’individuo",
+    "options": {
+      "A": "Le risorse interne dell’individuo",
+      "B": "I principi dell’allenamento",
+      "C": "La costituzione, la condizione, la   coordinazione e la mobilità articolare",
+      "D": "L’affinamento del gesto"
+    },
+    "correct": ""
+  },
+  {
+    "id": 783,
+    "question": "Metodologia \n\nPer unità di base del movimento intendiamo:",
+    "options": {
+      "A": "Amplificare o inibire le informazioni  provenienti dagli analizzatori",
+      "B": "Esercitarsi sulle singole azioni delle   nuotate",
+      "C": "Stimolare i differenti meccanismi   energetici",
+      "D": "Curare al massimo la comunicazione   non verbale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 784,
+    "question": "Metodologia \n\nPerché lo stile libero è la nuotata più veloce?",
+    "options": {
+      "A": "Perché si possono fare la virate a   capovolta senza toccare con le mani",
+      "B": "Perché è la nuotata in cui il nuotatore  può applicare la massima potenza  angolare con un azione propulsiva  continua",
+      "C": "Perché l’azione propulsiva delle   gambe è particolarmente efficace",
+      "D": "Perché a differenza che negli altri  stili, si nuota sempre in superficie"
+    },
+    "correct": ""
+  },
+  {
+    "id": 790,
+    "question": "Metodologia \n\nQual è l’età cronologica in cui gli stimoli per la \nvelocità, o rapidità, possono avere maggiore \nefficacia? \n\ncentrale",
+    "options": {
+      "A": "Di formazione",
+      "B": "Di costruzione",
+      "C": "Di prestazione",
+      "D": "Di controllo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 792,
+    "question": "Metodologia \n\nQual è la fase più propulsiva della gambata a \nrana?",
+    "options": {
+      "A": "6-12 anni",
+      "B": "Dai 12 ani in su",
+      "C": "3-6 anni",
+      "D": "0-6 anni"
+    },
+    "correct": ""
+  },
+  {
+    "id": 797,
+    "question": "Metodologia \n\nQuale dei seguenti non è un criterio di \nselezione dei talenti da avviare all’attività \nagonistica?",
+    "options": {
+      "A": "120 battiti/minuto",
+      "B": "La massimale (220-età)",
+      "C": "70% - 90% della frequenza cardiaca   massimale",
+      "D": "Non più del 70% della frequenza   cardiaca massimale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 801,
+    "question": "Metodologia \n\nQuale delle seguenti è una capacità \ncoordinativa generale?  \n\nmaggiormente fra quattro e sei anni",
+    "options": {
+      "A": "Le capacità condizionali non mostrano   differenze fra i sessi",
+      "B": "Le capacità condizionali sono sempre  sensibili all’allenamento, anche  generale",
+      "C": "Le capacità coordinative sono forza,   resistenza e velocità",
+      "D": "Determina un adattamento che si   conclude con l’applicazione dello  stimolo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 815,
+    "question": "Metodologia \n\nQuale tra queste è la capacità coordinativa più \nimportante per il nuoto?",
+    "options": {
+      "A": "Fattori cinematici",
+      "B": "Dinamica del gesto",
+      "C": "Coordinazione inter- ed   intramuscolare",
+      "D": "Tutte le risposte precedenti"
+    },
+    "correct": ""
+  },
+  {
+    "id": 829,
+    "question": "Metodologia \n\nQuali sono i fattori della prestazione sportiva?",
+    "options": {
+      "A": "Acustico",
+      "B": "Tattile",
+      "C": "Cinestetico",
+      "D": "Ottico"
+    },
+    "correct": ""
+  },
+  {
+    "id": 839,
+    "question": "Metodologia \n\nQuali sono le informazioni che raccogliamo \ndall’analizzatore statico-dinamico? \n\nmultilateralità",
+    "options": {
+      "A": "Durata, densità, intensità e   multilateralità",
+      "B": "Costituzione, condizione,   coordinazione, controllo",
+      "C": "Volume, durata, densità e intensità",
+      "D": "Movimenti fini"
+    },
+    "correct": ""
+  },
+  {
+    "id": 851,
+    "question": "Metodologia \n\nQuando abbiamo la certezza che un errore sia \nstato corretto?",
+    "options": {
+      "A": "Onde sonore",
+      "B": "Segnali luminosi",
+      "C": "Pressione e calore",
+      "D": "Posizione di una parte del corpo   rispetto a un’altra e stato di tensione  di un muscolo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 852,
+    "question": "Metodologia \n\nQuando è consigliabile far eseguire esercizi di \ncoordinazione?",
+    "options": {
+      "A": "Sin dalla prima lezione in vasca alta",
+      "B": "Quando le forme globali delle   nuotate sono state ben apprese ed  automatizzate",
+      "C": "Non appena gli allievi hanno   acquisito le prime forme di  propulsione",
+      "D": "Sempre    FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 861,
+    "question": "Metodologia \n\nTra i parametri del carico fisico, cos’è la \ndensità?",
+    "options": {
+      "A": "Uno alla fine della fase di recupero  quando le mani entrano in acqua e  uno subito dopo lo scivolamento in  fase di presa",
+      "B": "Uno alla fine della fase di recupero  quando le mani entrano in acqua e  uno nella fase di spinta",
+      "C": "Uno durante la fase di trazione e uno   alla fine della fase di presa",
+      "D": "Uno dopo la fase di presa e uno dopo   la fase di recupero quando le mani  entrano in acqua"
+    },
+    "correct": ""
+  },
+  {
+    "id": 862,
+    "question": "Metodologia \n\nTra quelle elencate quali sono le condizioni \nche favoriscono lo sviluppo delle capacità \ncoordinative?",
+    "options": {
+      "A": "Che siano eseguite tecniche precise,   scelte tra i fondamentali del nuoto",
+      "B": "Che gli esercizi proposti diventino  immediatamente più difficili e più  complicati",
+      "C": "Che venga utilizzato un allenamento   ricco di stimoli motori",
+      "D": "Che ogni esercizio venga ripetuto,   identico, numerose volte"
+    },
+    "correct": ""
+  },
+  {
+    "id": 871,
+    "question": "Psicopedagogia \n\nCaratteristiche di un bambino da 3 a 7 anni \n\ndell’esecuzione",
+    "options": {
+      "A": "Si definiscono alcuni aspetti   dell’esecuzione e altri sono lasciati  alla scelta dell’allievo",
+      "B": "Non prevede la fase di recupero",
+      "C": "Non si richiede nessuna esecuzione  ma si agisce sul contesto per  stimolare l’azione dell’allievo",
+      "D": "Si definiscono tutti i dettagli   dell’esecuzione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 880,
+    "question": "Psicopedagogia \n\nCosa s’intende per autostima?",
+    "options": {
+      "A": "Motricità volontaria",
+      "B": "Motricità involontaria",
+      "C": "Strutturazione percettiva e coscienza   del proprio corpo",
+      "D": "Immagine sintetica del corpo,  rappresentazione decentrata,  rappresentazione mentale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 882,
+    "question": "Psicopedagogia \n\nCosa s’intende per linguaggio del corpo?",
+    "options": {
+      "A": "Postura, gesti, movimenti,   espressioni e mimica che  contraddicono la comunicazione  verbale",
+      "B": "Postura, gesti, movimenti,   espressioni e mimica che  accompagnano la parola e rendendo  la comunicazione più comunicativa  esprimendo il messaggio di relazione",
+      "C": "Postura, gesti, movimenti,   espressioni e mimica che  accompagnano la parola e rendendo  la comunicazione incomprensibile",
+      "D": "L’insieme delle capacità coordinative   e condizionali   Cosa s’intende per linguaggio?"
+    },
+    "correct": ""
+  },
+  {
+    "id": 888,
+    "question": "Psicopedagogia \n\nDefinizione di contesto: \n\ncomunicazione",
+    "options": {
+      "A": "Il sistema di segni articolato da una  grammatica e una sintassi che  consente la comunicazione",
+      "B": "Il sistema di segni con cui si rende   più efficiente una comunicazione",
+      "C": "L’inflessione linguistica",
+      "D": "Comportarsi in base alle varie   esigenze, considerando il ruolo di  educatore"
+    },
+    "correct": ""
+  },
+  {
+    "id": 900,
+    "question": "Psicopedagogia \n\nIl paralinguaggio:",
+    "options": {
+      "A": "Il contenuto della comunicazione",
+      "B": "Beneficiario della comunicazione",
+      "C": "Colui al quale è indirizzato il   messaggio",
+      "D": "Il sistema di segni usato per   comunicare"
+    },
+    "correct": "A"
+  },
+  {
+    "id": 911,
+    "question": "Psicopedagogia \n\nL’apprendimento è facilitato:",
+    "options": {
+      "A": "Elementi della comunicazione",
+      "B": "Determinati e gestiti dall’istruttore",
+      "C": "Affidati al caso",
+      "D": "Nessun allievo può realmente   imparare"
+    },
+    "correct": ""
+  },
+  {
+    "id": 922,
+    "question": "Psicopedagogia \n\nL’istruttore assume un atteggiamento \ndirettivo:",
+    "options": {
+      "A": "Dall’ambiente della piscina",
+      "B": "Dalla motivazione",
+      "C": "Dall’età",
+      "D": "Dal sesso"
+    },
+    "correct": ""
+  },
+  {
+    "id": 923,
+    "question": "Psicopedagogia \n\nL’istruttore assume un atteggiamento non \ndirettivo:",
+    "options": {
+      "A": "Quando si pone in posizione di   diversità rispetto al gruppo e ne  assume la conduzione",
+      "B": "Quando applica una logica sfumata   (fuzzy)",
+      "C": "Quando si pone in condizione di   vicinanza con il gruppo ma ne  assume la leadership",
+      "D": "Quando si pone in condizione di   parità e interagisce con il gruppo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 932,
+    "question": "Psicopedagogia \n\nLa fanciullezza va: \n\nfare",
+    "options": {
+      "A": "Deve umiliarlo",
+      "B": "Deve proporre esercizi adeguati",
+      "C": "Deve curare la tecnica",
+      "D": "È il leader del gruppo"
+    },
+    "correct": ""
+  },
+  {
+    "id": 933,
+    "question": "Psicopedagogia \n\nLa figura del leader all’interno del gruppo di \nlavoro è:",
+    "options": {
+      "A": "Una figura scomoda, che mette i   bastoni tra le ruote a tutto quello che  cerchiamo di fare durante  l’insegnamento, va combattuta e  indebolita",
+      "B": "Colui che esprime una personalità   carismatica in grado di soddisfare le  esigenze di tutti i membri del gruppo",
+      "C": "Un modello di vita",
+      "D": "Una figura carismatica, in genere il  più dotato dal punto di vista  prestazionale, pertanto sarà il  soggetto del nostro interesse  previlegiato"
+    },
+    "correct": ""
+  },
+  {
+    "id": 940,
+    "question": "Psicopedagogia \n\nLa prossemica studia: \n\nfedelmente la tecnica di nuotata del \nsuo istruttore",
+    "options": {
+      "A": "Far ripetere all’allievo, fino alla   meccanizzazione, il movimento in  acqua",
+      "B": "Correggere gli errori del movimento   appena si manifestano",
+      "C": "Stimolare l’allievo ad una riflessione  cosciente e continua sul proprio  movimento",
+      "D": "Il bisogno di muoversi e fare sport"
+    },
+    "correct": ""
+  },
+  {
+    "id": 949,
+    "question": "Psicopedagogia \n\nLe mansioni in un’organizzazione \ncorrispondono a:",
+    "options": {
+      "A": "Accompagna l’espressione verbale  come intensità, ritmo, la velocità e  l’intonazione",
+      "B": "Definisce il modo in cui una persona   inconsapevolmente struttura lo spazio  tra sé e gli altri nel corso delle  interazioni sociali",
+      "C": "Riguarda la capacità di ricevere   informazioni dall’esterno del proprio  corpo ed elaborare delle risposte  sotto forma di movimento.",
+      "D": "È una caratteristica del linguaggio   verbale"
+    },
+    "correct": ""
+  },
+  {
+    "id": 953,
+    "question": "Psicopedagogia \n\nLo sviluppo cognitivo, emotivo ed affettivo è \nun processo:",
+    "options": {
+      "A": "Motivazioni estrinseche",
+      "B": "Motivazioni personali",
+      "C": "Motivazioni sociali",
+      "D": "Motivazioni intrinseche"
+    },
+    "correct": ""
+  },
+  {
+    "id": 96,
+    "question": "dell’immaginazione",
+    "options": {
+      "A": "Sono utilizzati per lo scopo per il   quale sono stati realizzati",
+      "B": "Sono inutili",
+      "C": "Sono dannosi",
+      "D": "Il contenuto della comunicazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 969,
+    "question": "Psicopedagogia \n\nPer un fanciullo dai 6 agli 11 anni il gioco è \nprevalentemente:",
+    "options": {
+      "A": "Proporlo durante la ginnastica   prenatatoria",
+      "B": "Dimostrarlo correttamente",
+      "C": "Non dare troppa confidenza agli   allievi",
+      "D": "Prendere informazioni sulla vita   privata degli allievi"
+    },
+    "correct": ""
+  },
+  {
+    "id": 970,
+    "question": "Psicopedagogia \n\nProfessionalità dell’istruttore di nuoto è \nsinonimo di:",
+    "options": {
+      "A": "Massima competenza tecnica",
+      "B": "Conoscenza tecnico didattica –   Capacità comunicativa e relazionale",
+      "C": "Massima conoscenza della didattica e   grande capacità comunicativa",
+      "D": "Carisma e autorevolezza    FEDERAZIONE ITALIANA NUOTO - SETTORE ISTRUZIONE TECNICA – www.federnuoto.it"
+    },
+    "correct": ""
+  },
+  {
+    "id": 971,
+    "question": "Psicopedagogia \n\nQual è la distanza definita sociale, che \nl’istruttore adotta se deve dare disposizioni \ngenerali?",
+    "options": {
+      "A": "100 metri",
+      "B": "10 metri",
+      "C": "40 centimetri",
+      "D": "120 centimetri"
+    },
+    "correct": ""
+  },
+  {
+    "id": 979,
+    "question": "Psicopedagogia \n\nQuali possono essere i disturbi di una \ncomunicazione?",
+    "options": {
+      "A": "Estetica",
+      "B": "Aggregazione sociale",
+      "C": "Gioco",
+      "D": "Affettiva"
+    },
+    "correct": ""
+  },
+  {
+    "id": 980,
+    "question": "Psicopedagogia \n\nQuali possono essere le reazioni del ricevente \nuna comunicazione?",
+    "options": {
+      "A": "Conferma, negazione, disconferma,   squalifica",
+      "B": "Negazione, rabbia, contrattazione,   depressione, accettazione",
+      "C": "Presa, trazione, spinta, recupero",
+      "D": "Introduzione, apprendimento,   consolidamento, ricreazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 981,
+    "question": "Psicopedagogia \n\nQuali sono gli aspetti che influiscono nello \nsviluppo della personalità?",
+    "options": {
+      "A": "Biologici e psicologici",
+      "B": "Biologici, meccanici, cognitivi, sociali,   Quali sono gli elementi della comunicazione?",
+      "C": "Emittente, messaggio, destinatario,   affettivi, metabolici",
+      "D": "Biologici e innati"
+    },
+    "correct": ""
+  },
+  {
+    "id": 990,
+    "question": "Psicopedagogia \n\nSaper comunicare significa anche saper: \n\ncodice, canale, contesto",
+    "options": {
+      "A": "Grammatica, semantica e sintattica",
+      "B": "Creatività, sensibilità e   intraprendenza",
+      "C": "Emittente e ricevente",
+      "D": "Conferma, disconferma e negazione"
+    },
+    "correct": ""
+  },
+  {
+    "id": 991,
+    "question": "Psicopedagogia \n\nSecondo una corretta definizione il gruppo è:",
+    "options": {
+      "A": "Un insieme dinamico di individui che  si percepiscono vicendevolmente, più  o meno indipendenti per qualche  aspetto",
+      "B": "Una squadra vincente",
+      "C": "Un insieme di individui",
+      "D": "Un insieme di persone legate da   reciproca simpatia"
+    },
+    "correct": ""
+  },
+  {
+    "id": 1000,
+    "question": "Psicopedagogia \n\nUna barriera della comunicazione è: \n\nall’apprendimento",
+    "options": {
+      "A": "Sono motivazioni che accelerano i   tempi di apprendimento",
+      "B": "Sono attitudini personali",
+      "C": "Egocentrismo, realismo, animismo,   finalismo",
+      "D": "Ecumenismo, realismo, irredentismo"
+    },
+    "correct": "C"
+  }
+]

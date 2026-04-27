@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Quiz Nuoto</title>
+<style>
+body { font-family: Arial; padding: 20px; }
+.question { margin-bottom: 20px; padding: 10px; border: 1px solid #ccc; }
+.correct { background-color: #c8f7c5; }
+.wrong { background-color: #f7c5c5; }
+</style>
+</head>
+<body>
+
+<h1>Quiz Istruttore Nuoto</h1>
+<div id="quiz"></div>
+<button onclick="verifica()">Verifica</button>
+<button onclick="generaQuiz()">Nuovo Quiz</button>
+<h2 id="risultato"></h2>
+
+<script>
+
+let allQuestions = [];
+let selectedQuestions = [];
+
+async function loadQuestions() {
+  try {
+    const res = await fetch("questions.json");
+    allQuestions = await res.json();
+    generaQuiz();
+  } catch (e) {
+    document.getElementById("quiz").innerHTML = 
+      "<p style='color:red'>Errore caricamento questions.json. Avvia il file con un server locale (es: Live Server di VSCode).</p>";
+    console.error(e);
+  }
+}
+
+function shuffle(array) {
+  let arr = [...array];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function generaQuiz() {
+  if (!allQuestions.length) return;
+
+  selectedQuestions = shuffle(allQuestions).slice(0, 50);
+
+  let quizDiv = document.getElementById("quiz");
+  quizDiv.innerHTML = "";
+
+  selectedQuestions.forEach((q, index) => {
+    let div = document.createElement("div");
+    div.className = "question";
+    div.id = "q" + index;
+
+    let html = `<p><b>${index + 1}) ${q.question}</b></p>`;
+
+    for (let key in q.options) {
+      html += `
+        <label>
+          <input type="radio" name="q${index}" value="${key}">
+          ${key}) ${q.options[key]}
+        </label><br>
+      `;
+    }
+
+    div.innerHTML = html;
+    quizDiv.appendChild(div);
+  });
+
+  document.getElementById("risultato").innerText = "";
+}
+
+function verifica() {
+  let score = 0;
+
+  selectedQuestions.forEach((q, index) => {
+    let selected = document.querySelector(`input[name="q${index}"]:checked`);
+    let div = document.getElementById("q" + index);
+
+    div.classList.remove("correct", "wrong");
+
+    if (selected && q.correct !== undefined) {
+      if (selected.value == q.correct) {
+        score++;
+        div.classList.add("correct");
+      } else {
+        div.classList.add("wrong");
+      }
+    } else {
+      div.classList.add("wrong");
+    }
+  });
+
+  document.getElementById("risultato").innerText =
+    `Punteggio: ${score} / 50 (${(score/50*100).toFixed(0)}%)`;
+}
+
+loadQuestions();
+
+</script>
+
+</body>
+</html>
